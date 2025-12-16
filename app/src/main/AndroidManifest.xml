@@ -1,18 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest
-    xmlns:android="http://schemas.android.com/apk/res/android"
-    android:versionCode="1"
-    android:versionName="1.0">
-
-    <!-- Beware that these values are overridden by the build.gradle file -->
-    <uses-sdk android:minSdkVersion="23" android:targetSdkVersion="36" />
-
-    <application
-	    android:allowBackup="true">
-
-        <activity
-            android:name=".DisplayMessageActivity"
-            android:parentActivityName=".MainActivity" />
-    </application>
+    xmlns:android="http://schemas.android.com/apk/res/android" >
 </manifest>
-
